@@ -1,0 +1,765 @@
+{
+  "quests": [
+    {
+      "id": "rescue_villager",
+      "title": "Rescue the Captive",
+      "description": "Find and rescue a captured individual from a dangerous location.",
+      "steps": [
+        {
+          "base": "Locate the area where the captive is held.",
+          "variants": [
+            "Locate the area where the captive is held.",
+            "Then, locate the area where the captive is held.",
+            "As planned, locate the area where the captive is held."
+          ]
+        },
+        {
+          "base": "Overcome any obstacles guarding the captive.",
+          "variants": [
+            "Overcome any obstacles guarding the captive.",
+            "Then, overcome any obstacles guarding the captive.",
+            "As planned, overcome any obstacles guarding the captive."
+          ]
+        },
+        {
+          "base": "Escort the captive to safety.",
+          "variants": [
+            "Escort the captive to safety.",
+            "Then, escort the captive to safety.",
+            "As planned, escort the captive to safety."
+          ]
+        }
+      ],
+      "tags": [
+        "rescue"
+      ],
+      "state": "template"
+    },
+    {
+      "id": "fetch_generic_001",
+      "title": "Fetch the Item",
+      "description": "Retrieve a specified item from a location and return it.",
+      "template": "fetch",
+      "parameters": [
+        "item",
+        "location",
+        "giver"
+      ],
+      "steps": [
+        {
+          "base": "Travel to LOCATION_ID_PLACEHOLDER.",
+          "variants": [
+            "Journey toward LOCATION_ID_PLACEHOLDER through winding paths.",
+            "Make your way to LOCATION_ID_PLACEHOLDER.",
+            "Set out toward LOCATION_ID_PLACEHOLDER under caution."
+          ]
+        },
+        {
+          "base": "Retrieve ITEM_ID_PLACEHOLDER.",
+          "variants": [
+            "Secure ITEM_ID_PLACEHOLDER from its hiding place.",
+            "Recover ITEM_ID_PLACEHOLDER from the area.",
+            "Find and take ITEM_ID_PLACEHOLDER."
+          ]
+        },
+        {
+          "base": "Return to GIVER_ID_PLACEHOLDER.",
+          "variants": [
+            "Bring ITEM_ID_PLACEHOLDER back to GIVER_ID_PLACEHOLDER.",
+            "Deliver the item to GIVER_ID_PLACEHOLDER.",
+            "Return and speak with GIVER_ID_PLACEHOLDER."
+          ]
+        }
+      ],
+      "tags": [
+        "template",
+        "quest",
+        "fetch"
+      ],
+      "state": "template"
+    },
+    {
+      "id": "deliver_generic_001",
+      "title": "Deliver the Item",
+      "description": "Deliver an item from one NPC to another.",
+      "template": "deliver",
+      "parameters": [
+        "item",
+        "giver",
+        "target"
+      ],
+      "steps": [
+        {
+          "base": "Collect ITEM_ID_PLACEHOLDER from GIVER_ID_PLACEHOLDER.",
+          "variants": [
+            "Obtain ITEM_ID_PLACEHOLDER from GIVER_ID_PLACEHOLDER.",
+            "Receive ITEM_ID_PLACEHOLDER from GIVER_ID_PLACEHOLDER.",
+            "Take ITEM_ID_PLACEHOLDER from GIVER_ID_PLACEHOLDER."
+          ]
+        },
+        {
+          "base": "Deliver ITEM_ID_PLACEHOLDER to TARGET_ID_PLACEHOLDER.",
+          "variants": [
+            "Bring ITEM_ID_PLACEHOLDER to TARGET_ID_PLACEHOLDER.",
+            "Hand over ITEM_ID_PLACEHOLDER to TARGET_ID_PLACEHOLDER.",
+            "Give ITEM_ID_PLACEHOLDER to TARGET_ID_PLACEHOLDER as instructed."
+          ]
+        }
+      ],
+      "tags": [
+        "template",
+        "quest",
+        "deliver"
+      ],
+      "state": "template"
+    },
+    {
+      "id": "investigate_generic_001",
+      "title": "Investigate the Anomaly",
+      "description": "Look into strange happenings or events at a specific location.",
+      "template": "investigate",
+      "parameters": [
+        "location",
+        "report_to"
+      ],
+      "steps": [
+        {
+          "base": "Travel to LOCATION_ID_PLACEHOLDER.",
+          "variants": [
+            "Head out to LOCATION_ID_PLACEHOLDER to begin your investigation.",
+            "Make your way to LOCATION_ID_PLACEHOLDER for closer inspection.",
+            "Go to LOCATION_ID_PLACEHOLDER and assess the situation."
+          ]
+        },
+        {
+          "base": "Investigate the area for clues.",
+          "variants": [
+            "Search for signs of disturbance or unusual activity.",
+            "Look into anything suspicious at the location.",
+            "Gather information on the strange happenings."
+          ]
+        },
+        {
+          "base": "Report findings to REPORT_TO_ID_PLACEHOLDER.",
+          "variants": [
+            "Return to REPORT_TO_ID_PLACEHOLDER and share what you discovered.",
+            "Deliver your findings to REPORT_TO_ID_PLACEHOLDER.",
+            "Speak with REPORT_TO_ID_PLACEHOLDER about the anomaly."
+          ]
+        }
+      ],
+      "tags": [
+        "template",
+        "quest",
+        "investigate"
+      ],
+      "state": "template"
+    },
+    {
+      "id": "escort_generic_001",
+      "title": "Escort the Individual",
+      "description": "Safely escort an NPC from one location to another.",
+      "template": "escort",
+      "parameters": [
+        "target",
+        "location"
+      ],
+      "steps": [
+        {
+          "base": "Meet with TARGET_ID_PLACEHOLDER.",
+          "variants": [
+            "Locate TARGET_ID_PLACEHOLDER and prepare for travel.",
+            "Find TARGET_ID_PLACEHOLDER to begin the escort.",
+            "Approach TARGET_ID_PLACEHOLDER to start the journey."
+          ]
+        },
+        {
+          "base": "Travel together to LOCATION_ID_PLACEHOLDER.",
+          "variants": [
+            "Accompany TARGET_ID_PLACEHOLDER to LOCATION_ID_PLACEHOLDER.",
+            "Ensure TARGET_ID_PLACEHOLDER reaches LOCATION_ID_PLACEHOLDER safely.",
+            "Guide TARGET_ID_PLACEHOLDER through the route to LOCATION_ID_PLACEHOLDER."
+          ]
+        }
+      ],
+      "tags": [
+        "template",
+        "quest",
+        "escort"
+      ],
+      "state": "template"
+    },
+    {
+      "id": "destroy_generic_001",
+      "title": "Destroy the Target",
+      "description": "Find and eliminate a specific object, creature, or structure.",
+      "template": "destroy",
+      "parameters": [
+        "target",
+        "location"
+      ],
+      "steps": [
+        {
+          "base": "Travel to LOCATION_ID_PLACEHOLDER.",
+          "variants": [
+            "Head to LOCATION_ID_PLACEHOLDER where the target is located.",
+            "Make your way toward LOCATION_ID_PLACEHOLDER.",
+            "Proceed to LOCATION_ID_PLACEHOLDER cautiously."
+          ]
+        },
+        {
+          "base": "Destroy TARGET_ID_PLACEHOLDER.",
+          "variants": [
+            "Eliminate TARGET_ID_PLACEHOLDER as instructed.",
+            "Neutralize TARGET_ID_PLACEHOLDER by any means necessary.",
+            "Complete your objective by destroying TARGET_ID_PLACEHOLDER."
+          ]
+        }
+      ],
+      "tags": [
+        "template",
+        "quest",
+        "destroy"
+      ],
+      "state": "template"
+    },
+    {
+  "id": "main_arc_hero_journey_001",
+  "title": "The Hero’s Journey",
+  "description": "A mythic quest that spans trials, revelations, and transformation. Structured with both the 12-step Story Circle and Freytag’s dramatic phases.",
+  "template": "hero_journey",
+  "parameters": ["hero", "guide", "villain", "artifact"],
+  "structure": "12_step_story_circle_with_freytag",
+  "tags": ["template", "main_arc", "story_circle", "freytag", "dynamic"],
+  "state": "template",
+  "freytag_phase_map": {
+    "call_to_adventure": "exposition",
+    "refusal_of_the_call": "exposition",
+    "meeting_the_mentor": "exposition",
+    "crossing_the_threshold": "rising",
+    "tests_allies_enemies": "rising",
+    "approach_to_the_inmost_cave": "rising",
+    "ordeal": "climax",
+    "reward": "falling",
+    "the_road_back": "falling",
+    "resurrection": "resolution",
+    "return_with_the_elixir": "resolution"
+  },
+  "steps_meta": [
+    {
+      "id": "call_to_adventure",
+      "summary": "The hero is introduced and receives a challenge.",
+      "freytag_phase": "exposition",
+      "story_circle_beats": ["You","Need","Go","Search","Find","Take","Return","Change"]
+    },
+    {
+      "id": "refusal_of_the_call",
+      "summary": "Doubt or fear causes hesitation.",
+      "freytag_phase": "exposition",
+      "story_circle_beats": ["You","Need","Go","Search","Find","Take","Return","Change"]
+    },
+    {
+      "id": "meeting_the_mentor",
+      "summary": "A guide appears, offering tools or wisdom.",
+      "freytag_phase": "exposition",
+      "story_circle_beats": ["You","Need","Go","Search","Find","Take","Return","Change"]
+    },
+    {
+      "id": "crossing_the_threshold",
+      "summary": "The hero leaves the familiar world.",
+      "freytag_phase": "rising",
+      "story_circle_beats": ["You","Need","Go","Search","Find","Take","Return","Change"]
+    },
+    {
+      "id": "tests_allies_enemies",
+      "summary": "Challenges and relationships emerge.",
+      "freytag_phase": "rising",
+      "story_circle_beats": ["You","Need","Go","Search","Find","Take","Return","Change"]
+    },
+    {
+      "id": "approach_to_the_inmost_cave",
+      "summary": "Near the heart of danger, preparation deepens.",
+      "freytag_phase": "rising",
+      "story_circle_beats": ["You","Need","Go","Search","Find","Take","Return","Change"]
+    },
+    {
+      "id": "ordeal",
+      "summary": "The major crisis—the hero faces death or greatest fear.",
+      "freytag_phase": "climax",
+      "story_circle_beats": ["You","Need","Go","Search","Find","Take","Return","Change"]
+    },
+    {
+      "id": "reward",
+      "summary": "After surviving, the hero claims a prize.",
+      "freytag_phase": "falling",
+      "story_circle_beats": ["You","Need","Go","Search","Find","Take","Return","Change"]
+    },
+    {
+      "id": "the_road_back",
+      "summary": "The journey home begins, often with pursuit or cost.",
+      "freytag_phase": "falling",
+      "story_circle_beats": ["You","Need","Go","Search","Find","Take","Return","Change"]
+    },
+    {
+      "id": "resurrection",
+      "summary": "Final test where everything is at stake.",
+      "freytag_phase": "resolution",
+      "story_circle_beats": ["You","Need","Go","Search","Find","Take","Return","Change"]
+    },
+    {
+      "id": "return_with_the_elixir",
+      "summary": "The hero returns changed, bearing wisdom or power.",
+      "freytag_phase": "resolution",
+      "story_circle_beats": ["You","Need","Go","Search","Find","Take","Return","Change"]
+    }
+  ]
+},
+    {
+      "id": "radiant_bounty",
+      "title": "Radiant Bounty",
+      "description": "Track and capture a wanted criminal.",
+      "template": "radiant_bounty",
+      "parameters": ["target", "location", "issuer"],
+      "steps": [
+        {
+          "base": "Receive bounty details from ISSUER_ID_PLACEHOLDER.",
+          "variants": [
+            "Obtain the bounty from ISSUER_ID_PLACEHOLDER.",
+            "ISSUER_ID_PLACEHOLDER posts the bounty for TARGET_ID_PLACEHOLDER."
+          ]
+        },
+        {
+          "base": "Track TARGET_ID_PLACEHOLDER to LOCATION_ID_PLACEHOLDER.",
+          "variants": [
+            "Locate TARGET_ID_PLACEHOLDER in LOCATION_ID_PLACEHOLDER.",
+            "Pursue TARGET_ID_PLACEHOLDER to LOCATION_ID_PLACEHOLDER."
+          ]
+        },
+        {
+          "base": "Capture or defeat TARGET_ID_PLACEHOLDER.",
+          "variants": [
+            "Apprehend TARGET_ID_PLACEHOLDER.",
+            "Neutralize TARGET_ID_PLACEHOLDER."
+          ]
+        },
+        {
+          "base": "Return to ISSUER_ID_PLACEHOLDER for reward.",
+          "variants": [
+            "Bring proof of capture to ISSUER_ID_PLACEHOLDER.",
+            "Report success to ISSUER_ID_PLACEHOLDER."
+          ]
+        }
+      ],
+      "tags": ["radiant", "crime", "bounty"],
+      "state": "template"
+    },
+    {
+      "id": "radiant_peace_broker",
+      "title": "Radiant Peace Broker",
+      "description": "Negotiate peace between warring factions.",
+      "template": "radiant_peace_broker",
+      "parameters": ["faction_a", "faction_b", "mediator"],
+      "steps": [
+        {
+          "base": "Meet MEDIATOR_ID_PLACEHOLDER to receive terms.",
+          "variants": [
+            "Speak with MEDIATOR_ID_PLACEHOLDER.",
+            "Gather at meeting hall with MEDIATOR_ID_PLACEHOLDER."
+          ]
+        },
+        {
+          "base": "Convene talks with FACTION_A_ID_PLACEHOLDER and FACTION_B_ID_PLACEHOLDER.",
+          "variants": [
+            "Bring both factions to the negotiation table.",
+            "Mediate discussion between FACTION_A_ID_PLACEHOLDER and FACTION_B_ID_PLACEHOLDER."
+          ]
+        },
+        {
+          "base": "Secure agreement terms.",
+          "variants": [
+            "Ensure agreement is signed.",
+            "Conclude the negotiation with mutual consent."
+          ]
+        }
+      ],
+      "tags": ["radiant", "faction", "negotiation"],
+      "state": "template"
+    },
+    {
+      "id": "radiant_riot_suppression",
+      "title": "Radiant Riot Suppression",
+      "description": "Assist guards in calming a violent riot.",
+      "template": "radiant_riot_suppression",
+      "parameters": ["location", "commander"],
+      "steps": [
+        {
+          "base": "Report to COMMANDER_ID_PLACEHOLDER at LOCATION_ID_PLACEHOLDER.",
+          "variants": [
+            "Meet COMMANDER_ID_PLACEHOLDER at the barricades.",
+            "Arrive at LOCATION_ID_PLACEHOLDER where COMMANDER_ID_PLACEHOLDER awaits."
+          ]
+        },
+        {
+          "base": "Help disperse the riot.",
+          "variants": [
+            "Use non-lethal methods to disperse the crowd.",
+            "Engage to protect civilians and restore order."
+          ]
+        }
+      ],
+      "tags": ["radiant", "chaos", "crowd_control"],
+      "state": "template"
+    },
+    {
+      "id": "radiant_aid_delivery",
+      "title": "Radiant Aid Delivery",
+      "description": "Deliver crucial aid to a region in crisis.",
+      "template": "radiant_aid_delivery",
+      "parameters": ["item", "destination"],
+      "steps": [
+        {
+          "base": "Collect ITEM_ID_PLACEHOLDER from supply depot.",
+          "variants": [
+            "Retrieve ITEM_ID_PLACEHOLDER from the quartermaster.",
+            "Collect ITEM_ID_PLACEHOLDER crates at the depot."
+          ]
+        },
+        {
+          "base": "Deliver ITEM_ID_PLACEHOLDER to DESTINATION_ID_PLACEHOLDER.",
+          "variants": [
+            "Travel to DESTINATION_ID_PLACEHOLDER to hand over the supplies.",
+            "Deliver ITEM_ID_PLACEHOLDER directly to the crisis zone."
+          ]
+        }
+      ],
+      "tags": ["radiant", "disaster", "delivery"],
+      "state": "template"
+    },
+    {
+      "id": "radiant_faction_recruitment",
+      "title": "Radiant Faction Recruitment",
+      "description": "Recruit allies for your faction's cause.",
+      "template": "radiant_faction_recruitment",
+      "parameters": ["faction", "recruit_target"],
+      "steps": [
+        {
+          "base": "Receive recruitment orders from FACTION_ID_PLACEHOLDER.",
+          "variants": [
+            "Meet faction leaders at the hall.",
+            "Receive assignment from FACTION_ID_PLACEHOLDER commander."
+          ]
+        },
+        {
+          "base": "Convince RECRUIT_TARGET_ID_PLACEHOLDER to join.",
+          "variants": [
+            "Persuade RECRUIT_TARGET_ID_PLACEHOLDER of the cause.",
+            "Negotiate terms with RECRUIT_TARGET_ID_PLACEHOLDER."
+          ]
+        }
+      ],
+      "tags": ["radiant", "faction", "recruitment"],
+      "state": "template"
+    },
+    {
+      "id": "radiant_smuggling_crackdown",
+      "title": "Radiant Smuggling Crackdown",
+      "description": "Intercept illegal goods and dismantle smuggling routes.",
+      "template": "radiant_smuggling_crackdown",
+      "parameters": ["location", "smuggler"],
+      "steps": [
+        {
+          "base": "Stakeout LOCATION_ID_PLACEHOLDER.",
+          "variants": [
+            "Observe the smuggling activity at LOCATION_ID_PLACEHOLDER.",
+            "Gather intel about the smugglers' movements."
+          ]
+        },
+        {
+          "base": "Confront SMUGGLER_ID_PLACEHOLDER.",
+          "variants": [
+            "Intercept SMUGGLER_ID_PLACEHOLDER before goods are moved.",
+            "Engage SMUGGLER_ID_PLACEHOLDER to halt the operation."
+          ]
+        }
+      ],
+      "tags": ["radiant", "faction", "crime"],
+      "state": "template"
+    },
+    {
+      "id": "radiant_border_patrol",
+      "title": "Radiant Border Patrol",
+      "description": "Secure faction borders against incursions.",
+      "template": "radiant_border_patrol",
+      "parameters": ["location"],
+      "steps": [
+        {
+          "base": "Patrol perimeter of LOCATION_ID_PLACEHOLDER.",
+          "variants": [
+            "Scout for enemy movements at LOCATION_ID_PLACEHOLDER.",
+            "Monitor the border for threats."
+          ]
+        }
+      ],
+      "tags": ["radiant", "faction", "defense"],
+      "state": "template"
+    },
+    {
+      "id": "radiant_assassination_target",
+      "title": "Radiant Assassination Target",
+      "description": "Locate and eliminate a high-value target.",
+      "template": "radiant_assassination_target",
+      "parameters": ["target", "location"],
+      "steps": [
+        {
+          "base": "Track TARGET_ID_PLACEHOLDER at LOCATION_ID_PLACEHOLDER.",
+          "variants": [
+            "Follow TARGET_ID_PLACEHOLDER discreetly.",
+            "Locate TARGET_ID_PLACEHOLDER's hideout."
+          ]
+        },
+        {
+          "base": "Eliminate TARGET_ID_PLACEHOLDER.",
+          "variants": [
+            "Neutralize the target quietly.",
+            "Execute the mission as instructed."
+          ]
+        }
+      ],
+      "tags": ["radiant", "crime", "assassination"],
+      "state": "template"
+    },
+    {
+      "id": "radiant_extortion_breakup",
+      "title": "Radiant Extortion Breakup",
+      "description": "Disrupt a local extortion ring.",
+      "template": "radiant_extortion_breakup",
+      "parameters": ["location", "gang_leader"],
+      "steps": [
+        {
+          "base": "Infiltrate LOCATION_ID_PLACEHOLDER where GANG_LEADER_ID_PLACEHOLDER operates.",
+          "variants": [
+            "Gain access to the gang's base at LOCATION_ID_PLACEHOLDER.",
+            "Approach LOCATION_ID_PLACEHOLDER undercover."
+          ]
+        },
+        {
+          "base": "Confront GANG_LEADER_ID_PLACEHOLDER.",
+          "variants": [
+            "Intimidate GANG_LEADER_ID_PLACEHOLDER into disbanding.",
+            "Defeat GANG_LEADER_ID_PLACEHOLDER and dismantle operations."
+          ]
+        }
+      ],
+      "tags": ["radiant", "crime", "justice"],
+      "state": "template"
+    },
+    {
+      "id": "radiant_underworld_spy",
+      "title": "Radiant Underworld Spy",
+      "description": "Infiltrate a criminal syndicate to gather intelligence.",
+      "template": "radiant_underworld_spy",
+      "parameters": ["location", "handler"],
+      "steps": [
+        {
+          "base": "Meet HANDLER_ID_PLACEHOLDER for briefing.",
+          "variants": [
+            "Receive spy assignment at safehouse.",
+            "Brief with HANDLER_ID_PLACEHOLDER before mission."
+          ]
+        },
+        {
+          "base": "Infiltrate LOCATION_ID_PLACEHOLDER.",
+          "variants": [
+            "Blend in with the criminal crowd.",
+            "Gather intelligence covertly."
+          ]
+        }
+      ],
+      "tags": ["radiant", "crime", "espionage"],
+      "state": "template"
+    },
+    {
+      "id": "qte_chase_generic",
+      "title": "Chase Encounter",
+      "type": "scene",
+      "steps": [
+        {
+          "menu": ["Dodge left", "Leap obstacle", "Push through crowd"],
+          "hidden_checks": ["DEX", "ATH"]
+        },
+        {
+          "menu": ["Slide under barrier", "Climb wall", "Throw distraction"],
+          "hidden_checks": ["DEX", "ATH", "INT"]
+        }
+      ],
+      "tags": ["qte", "action"]
+    },
+    {
+      "id": "qte_dialogue_showdown",
+      "title": "Dialogue Showdown",
+      "type": "scene",
+      "steps": [
+        {
+          "menu": ["Appeal to logic", "Threaten", "Bribe"],
+          "hidden_checks": ["CHA", "INS"]
+        },
+        {
+          "menu": ["Offer compromise", "Invoke law", "Challenge credibility"],
+          "hidden_checks": ["CHA", "PERSUASION"]
+        }
+      ],
+      "tags": ["qte", "social"]
+    },
+    {
+      "id": "qte_stealth_tail",
+      "title": "Stealth Tail",
+      "type": "scene",
+      "steps": [
+        {
+          "menu": ["Hide in alley", "Blend in crowd", "Take rooftop path"],
+          "hidden_checks": ["DEX", "PER"]
+        }
+      ],
+      "tags": ["qte", "stealth"]
+    },
+    {
+      "id": "qte_ambush_breakout",
+      "title": "Ambush Breakout",
+      "type": "scene",
+      "steps": [
+        {
+          "menu": ["Draw weapon", "Cast spell", "Retreat"],
+          "hidden_checks": ["STR", "DEX"]
+        }
+      ],
+      "tags": ["qte", "combat"]
+    },
+    {
+      "id": "qte_parkour_escape",
+      "title": "Parkour Escape",
+      "type": "scene",
+      "steps": [
+        {
+          "menu": ["Jump gap", "Climb wall", "Slide under barrier"],
+          "hidden_checks": ["DEX", "ATH"]
+        },
+        {
+          "menu": ["Grab ledge", "Swing from beam", "Wall run"],
+          "hidden_checks": ["DEX", "ATH", "ACROBATICS"]
+        }
+      ],
+      "tags": ["qte", "action"]
+    },
+    {
+      "id": "qte_bridge_collapse",
+      "title": "Bridge Collapse",
+      "type": "scene",
+      "steps": [
+        {
+          "menu": ["Run forward", "Jump to side", "Hold position"],
+          "hidden_checks": ["DEX", "CON"]
+        },
+        {
+          "menu": ["Leap to safety", "Grab dangling rope", "Brace for impact"],
+          "hidden_checks": ["DEX", "ATH", "CON"]
+        }
+      ],
+      "tags": ["qte", "hazard"]
+    },
+    {
+      "id": "qte_burning_building",
+      "title": "Burning Building Escape",
+      "type": "scene",
+      "steps": [
+        {
+          "menu": ["Run through flames", "Find alternate exit", "Help trapped civilian"],
+          "hidden_checks": ["STR", "CON"]
+        },
+        {
+          "menu": ["Break window", "Carry civilian", "Leap to safety"],
+          "hidden_checks": ["STR", "ATH", "CON"]
+        }
+      ],
+      "tags": ["qte", "hazard"]
+    },
+    {
+      "id": "qte_cart_runaway",
+      "title": "Runaway Cart",
+      "type": "scene",
+      "steps": [
+        {
+          "menu": ["Grab reins", "Jump off", "Brace for impact"],
+          "hidden_checks": ["DEX", "ATH"]
+        },
+        {
+          "menu": ["Cut harness", "Steer into obstacle", "Bail at turn"],
+          "hidden_checks": ["DEX", "ATH", "HANDLE_ANIMAL"]
+        }
+      ],
+      "tags": ["qte", "hazard"]
+    },
+    {
+      "id": "qte_flood_escape",
+      "title": "Flood Escape",
+      "type": "scene",
+      "steps": [
+        {
+          "menu": ["Swim to surface", "Find ladder", "Search for air pocket"],
+          "hidden_checks": ["CON", "ATH"]
+        },
+        {
+          "menu": ["Force open grate", "Dive under obstacle", "Climb debris"],
+          "hidden_checks": ["STR", "ATH", "CON"]
+        }
+      ],
+      "tags": ["qte", "hazard"]
+    },
+	{
+  "id": "radiant_clear_area",
+  "title": "Clear the Area",
+  "description": "Hostile forces are causing trouble in this area. Defeat them to restore safety.",
+  "state": "inactive",
+  "tags": ["combat", "radiant"],
+  "objectives": [
+    "Defeat all hostile enemies in the area."
+  ],
+  "rewards": {
+    "gold": 50,
+    "faction_reputation": {
+      "faction_id": "local_guard",
+      "amount": 5
+    }
+  },
+  "auto_trigger_conditions": {
+    "combat_encounter": true,
+    "location_tags": ["combat_zone", "ambush_site", "arena"]
+  }
+},
+{
+  "id": "faction_defense_operation",
+  "title": "Defend the Territory",
+  "description": "A faction stronghold is under attack! Rally to defend against hostile forces.",
+  "state": "inactive",
+  "tags": ["combat", "faction", "urgent"],
+  "objectives": [
+    "Repel enemy attackers in the faction’s territory."
+  ],
+  "rewards": {
+    "gold": 100,
+    "faction_reputation": {
+      "faction_id": "local_faction",
+      "amount": 10
+    },
+    "item_rewards": [
+      "faction_token"
+    ]
+  },
+  "auto_trigger_conditions": {
+    "combat_encounter": true,
+    "location_tags": ["combat_zone"],
+    "requires_faction": true
+  }
+}
+
+  }
+}
